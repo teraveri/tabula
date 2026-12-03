@@ -1,0 +1,10 @@
+/.deps/
+/.artifacts/
+/build/
+*.db
+*.db-*
+*.key
+*.pk8
+
+__pycache__/
+*.pyc
