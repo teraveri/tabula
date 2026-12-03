@@ -17,8 +17,8 @@ import (
 	"time"
 
 	"github.com/gin-gonic/gin"
-	service "github.com/jandigitrust/tabula"
 	"github.com/spf13/viper"
+	service "github.com/teraveri/tabula"
 	upstreamlog "github.com/veraison/services/log"
 )
 

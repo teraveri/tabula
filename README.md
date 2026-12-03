@@ -138,8 +138,20 @@ Deactivation stops new retrievals, subject to the 30-second CoSERV cache window.
 A saved artifact remains cryptographically valid until its own expiry; consumers
 requiring current activation must retrieve through CoSERV.
 
-Follow the [Sanctio workflow](../sanctio/docs/service-workflow.md) for publication
+Follow the [Sanctio workflow](https://github.com/teraveri/sanctio/blob/main/docs/service-workflow.md) for publication
 and material export. The Go `profile.VerifySigned` API accepts local publisher
 authority and exposes validated reference, platform, provenance and validity.
 It does not appraise live hardware evidence. See the
 [profile reference](docs/profile-v1.md#consumer-apis) for consumer APIs.
+
+For the native Confido Veraison engine, Sanctio can export a verified publication
+with `material --confido`. The consumer independently selects `/3` or the explicit
+`/4` platform policy and appraises a new challenge; see the
+[native handoff](https://github.com/teraveri/sanctio/blob/main/docs/native-confido.md).
+Tabula preserves the publisher-signed source and does not select the consumer's
+firmware/TCB policy or sign an attestation result. Neither HashBox nor the guest
+Attestor needs a CoSERV endpoint.
+
+The [Azure qualification record](https://github.com/jandigitrust/hashbox/blob/5c88573a557fb92a2b35d68a7b1f69890cb1f269/docs/qualification-2026-12-03.md) covers authenticated inactive submission,
+explicit activation, exact-byte CoSERV retrieval and independent native Confido
+appraisal. Raw evidence and private keys were kept outside the registry.

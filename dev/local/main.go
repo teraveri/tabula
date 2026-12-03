@@ -25,10 +25,10 @@ import (
 	"syscall"
 	"time"
 
-	tabula "github.com/jandigitrust/tabula"
 	"github.com/lestrrat-go/jwx/v2/jwa"
 	"github.com/lestrrat-go/jwx/v2/jwk"
 	"github.com/lestrrat-go/jwx/v2/jwt"
+	tabula "github.com/teraveri/tabula"
 )
 
 const audience = "tabula-local"

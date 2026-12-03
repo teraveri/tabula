@@ -8,9 +8,9 @@ import (
 	"time"
 
 	"github.com/gin-gonic/gin"
-	"github.com/jandigitrust/tabula/profile"
 	"github.com/lestrrat-go/jwx/v2/jwt"
 	"github.com/spf13/viper"
+	"github.com/teraveri/tabula/profile"
 	"github.com/veraison/services/auth"
 	coservapi "github.com/veraison/services/coserv/api"
 	"github.com/veraison/services/proto"

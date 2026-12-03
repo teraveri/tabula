@@ -16,9 +16,9 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/jandigitrust/tabula/profile"
 	"github.com/lestrrat-go/jwx/v2/jwa"
 	"github.com/lestrrat-go/jwx/v2/jwk"
+	"github.com/teraveri/tabula/profile"
 	"github.com/uptrace/bun"
 	"github.com/veraison/corim-store/pkg/model"
 	"github.com/veraison/corim-store/pkg/store"

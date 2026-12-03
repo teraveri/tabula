@@ -9,7 +9,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/jandigitrust/tabula/profile"
+	"github.com/teraveri/tabula/profile"
 )
 
 type Principal struct {

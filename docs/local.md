@@ -6,7 +6,7 @@ service, account, container runtime or Azure VM is required. It uses synthetic
 reference values and does not perform hardware attestation.
 
 Requirements: Linux, the [Tabula build prerequisites](../README.md#build-install-and-check)
-and an installed [Sanctio](../../sanctio/README.md#build-and-check). From the
+and an installed [Sanctio](https://github.com/teraveri/sanctio#build-and-check). From the
 Tabula source directory, build the service and local launcher:
 
 ```sh
@@ -126,6 +126,6 @@ to the Tabula service. Do not expose these listeners through a public tunnel.
 For a separately operated registry, run `tabula --config FILE` with your own
 OAuth provider, publisher keys and authorization policy as described in
 [Configure and run](../README.md#configure-and-run). Remote listeners require
-TLS. Use the [Sanctio workflow](../../sanctio/docs/service-workflow.md) for actual
+TLS. Use the [Sanctio workflow](https://github.com/teraveri/sanctio/blob/main/docs/service-workflow.md) for actual
 HashBox observations or build-adapter input; keep raw evidence and private keys
 outside the registry database.

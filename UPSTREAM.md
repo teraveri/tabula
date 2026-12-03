@@ -20,7 +20,7 @@ draft-11 with selected draft-12 additions. Rust/Go authoring JSON differs; share
 CBOR/COSE and profile semantics define interoperability.
 
 Sanctio vendors the MIT Rust crate with one documented
-[large-bytes decoder patch](../sanctio/vendor/corim-rs/PATCHES.md). Its wire/signature
+[large-bytes decoder patch](https://github.com/teraveri/sanctio/blob/main/vendor/corim-rs/PATCHES.md). Its wire/signature
 format is unchanged. This fixes real ordered IMA references exceeding 4 KiB.
 
 The module graph overrides upstream quic-go 0.59.0 with 0.59.1, which fixes

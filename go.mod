@@ -1,4 +1,4 @@
-module github.com/jandigitrust/tabula
+module github.com/teraveri/tabula
 
 go 1.26.11
 

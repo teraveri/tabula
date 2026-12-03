@@ -28,10 +28,10 @@ import (
 	"time"
 
 	"github.com/gin-gonic/gin"
-	"github.com/jandigitrust/tabula/profile"
 	"github.com/lestrrat-go/jwx/v2/jwa"
 	"github.com/lestrrat-go/jwx/v2/jwk"
 	"github.com/lestrrat-go/jwx/v2/jwt"
+	"github.com/teraveri/tabula/profile"
 	"github.com/veraison/corim/corim"
 )
 
